@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>VIVERSE Worlds Collection</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0f172a;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo-container {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .logo {
+            max-width: 150px;
+            width: 100%;
+            height: auto;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 24px;
+        }
+
+        .card-link {
+            text-decoration: none;
+            display: block;
+            height: 100%;
+        }
+
+        .card {
+            background-color: rgb(26, 35, 50);
+            border: 2px solid rgba(213, 226, 242, 0.1);
+            border-radius: 12px;
+            padding: 24px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            justify-content: center;
+            gap: 16px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.2);
+            border-color: rgba(213, 226, 242, 0.3);
+        }
+
+        .card-image-wrapper {
+            width: 100%;
+            max-width: 300px;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover .card-image-wrapper {
+            transform: scale(1.05);
+        }
+
+        .card-image {
+            width: 100%;
+            height: 148px;
+            object-fit: cover;
+            display: block;
+            transition: opacity 0.3s ease;
+        }
+
+        .card:hover .card-image {
+            opacity: 0.8;
+        }
+
+        .card-content {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .card-title {
+            color: rgb(213, 226, 242);
+            font-size: 1.125rem;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .card-description {
+            color: rgb(138, 155, 176);
+            font-size: 0.875rem;
+            line-height: 1.5;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-top: 4px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .badge-exhibition {
+            background: rgba(255, 138, 101, 0.2);
+            color: rgb(255, 138, 101);
+        }
+
+        .badge-3dgs {
+            background: rgba(255, 214, 102, 0.2);
+            color: rgb(255, 214, 102);
+        }
+
+        .badge-openbrush {
+            background: rgba(94, 234, 212, 0.2);
+            color: rgb(94, 234, 212);
+        }
+
+        .badge-hackathon {
+            background: rgba(236, 72, 153, 0.2);
+            color: rgb(236, 72, 153);
+        }
+
+        .badge-project {
+            background: rgba(56, 189, 248, 0.2);
+            color: rgb(56, 189, 248);
+        }
+
+        .badge-learning {
+            background: rgba(34, 211, 238, 0.2);
+            color: rgb(34, 211, 238);
+        }
+
+        .badge-polygon {
+            background: rgba(167, 139, 250, 0.2);
+            color: rgb(167, 139, 250);
+        }
+
+        .badge-lbe {
+            background: rgba(244, 114, 182, 0.2);
+            color: rgb(244, 114, 182);
+        }
+
+        .badge-lowpoly {
+            background: rgba(74, 222, 128, 0.2);
+            color: rgb(74, 222, 128);
+        }
+
+        .badge-video {
+            background: rgba(147, 197, 253, 0.2);
+            color: rgb(147, 197, 253);
+        }
+
+        @media (max-width: 768px) {
+            .logo {
+                max-width: 100px;
+            }
+
+            .logo-container {
+                margin-bottom: 2rem;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            body {
+                padding: 20px 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo-container">
+            <img src="Logo.png" alt="VIVERSE" class="logo">
+        </div>
+
+        <div class="grid">
+            <a href="https://worlds.viverse.com/7Z9qzmx" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="Mars-Gallery.jpg" alt="Mars Gallery" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Mars Gallery</h3>
+                        <span class="badge badge-exhibition">Interactive Exhibition</span>
+                        <p class="card-description">Explore an artistic exhibition space set on the red planet with immersive Martian landscapes.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/iAczvHN" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="Camp-taylor.jpg" alt="Camp Taylor" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Camp Taylor</h3>
+                        <span class="badge badge-3dgs">3D Gaussian Splatting</span>
+                        <p class="card-description">A virtual camping experience offering outdoor adventure and nature exploration in a peaceful setting.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/o9Q6PJF" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="Manji.jpg" alt="Manji" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Manji</h3>
+                        <span class="badge badge-openbrush">Open Brush</span>
+                        <p class="card-description">An immersive cultural experience showcasing traditional elements and interactive environments.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/CHQjxeE" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="Elands-Bay.jpg" alt="Elands Bay Cave" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Elands Bay Cave</h3>
+                        <span class="badge badge-exhibition">Interactive Exhibition</span>
+                        <p class="card-description">Step into an archaeological wonder and discover ancient heritage through virtual cave exploration.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/Y6iq8nb" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="office-crashout.jpg" alt="Office Crashout" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Office Crashout</h3>
+                        <span class="badge badge-hackathon">Hackathon Winner</span>
+                        <p class="card-description">Award-winning chaotic office simulation where you can unleash destruction in a corporate environment.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="http://worlds.viverse.com/NbuFNCa" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="Big-Daddy-Kane.jpg" alt="Big Daddy Kane" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Big Daddy Kane</h3>
+                        <span class="badge badge-exhibition">Interactive Exhibition</span>
+                        <p class="card-description">A tribute experience celebrating the legendary hip-hop artist with interactive music elements.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/qnAgaVg" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="cardington-museum.jpg" alt="Cardington Museum" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Cardington Museum - Royal College of Art</h3>
+                        <span class="badge badge-project">Live Project</span>
+                        <p class="card-description">Virtual museum showcasing art and design from the prestigious Royal College of Art collection.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/jXMgztJ" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="Sneedburg-hut.jpg" alt="Sneeuberg Hut" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Sneeuberg Hut</h3>
+                        <span class="badge badge-exhibition">Interactive Exhibition</span>
+                        <p class="card-description">Experience a cozy mountain retreat nestled in stunning South African wilderness landscapes.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/XiZs99J" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="ZOMBIE-apocalypse.jpg" alt="Zombie Apocalypse" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Zombie Apocalypse - Coleg y Cymoedd</h3>
+                        <span class="badge badge-learning">Learning Tool</span>
+                        <p class="card-description">Survive the undead outbreak in this thrilling zombie survival experience created by Welsh college students.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/CapMgPF" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="Knight-Watcher.jpg" alt="The Knight Watcher" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">The Knight Watcher</h3>
+                        <span class="badge badge-hackathon">Hackathon Winner</span>
+                        <p class="card-description">Award-winning medieval adventure where you guard the realm against approaching threats.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/GCLVoX8" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="Guardian-of-the-Colada-Morada.jpg" alt="Guardian of the Colada Morada" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Guardian of the Colada Morada</h3>
+                        <span class="badge badge-exhibition">Interactive Exhibition</span>
+                        <p class="card-description">Protect the traditional Ecuadorian beverage in this culturally rich interactive experience.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/FLBZr9D?view=&full3d=" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="Car-Show-room.jpg" alt="Car Show Room" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Car Show Room</h3>
+                        <span class="badge badge-polygon">Polygon Streaming</span>
+                        <p class="card-description">Browse stunning vehicles in a sleek virtual dealership with detailed automotive presentations.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/zh-TW/AoSwJNe" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="Nimbus.jpg" alt="Nimbus" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Nimbus</h3>
+                        <span class="badge badge-hackathon">Hackathon Winner</span>
+                        <p class="card-description">Award-winning cloud-themed adventure offering unique aerial exploration and atmospheric gameplay.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/THueeZg" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="whilsker-hill.jpg" alt="Whiskerhill: Pet Rescue" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Whiskerhill: Pet Rescue</h3>
+                        <span class="badge badge-3dgs">Generated 3DGS</span>
+                        <p class="card-description">Save adorable animals in this heartwarming pet rescue mission filled with furry friends.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/tbANFJ4" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="whiskerport.jpg" alt="Whisker port" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Whisker port</h3>
+                        <span class="badge badge-3dgs">Generated 3DGS</span>
+                        <p class="card-description">A charming harbor town populated by cats offering relaxing exploration and feline encounters.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/F9oHFda" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="STELLARIUM.jpg" alt="Stellarium" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Stellarium</h3>
+                        <span class="badge badge-exhibition">Interactive Exhibition</span>
+                        <p class="card-description">Journey through the cosmos in this astronomical observatory and stargazing experience.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/profile/thelittleprince" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="The-little-prince.jpg" alt="The Little Prince" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">The Little Prince</h3>
+                        <span class="badge badge-lbe">LBE Preview</span>
+                        <p class="card-description">Visit the beloved storybook world and meet characters from the classic tale.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/DrMviM2" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="DAy-X.jpg" alt="Day X" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Day X</h3>
+                        <span class="badge badge-hackathon">Hackathon Finalist</span>
+                        <p class="card-description">Hackathon finalist delivering an intense countdown-driven experience with high-stakes challenges.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/ZaxtUDP" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="Versailles.jpg" alt="Versailles" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Versailles</h3>
+                        <span class="badge badge-exhibition">Interactive Exhibition</span>
+                        <p class="card-description">Explore the stunning architecture and exotic animals of Versailles' original Royal Menagerie.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/yGSyrLm" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="Festa-Junina.jpg" alt="Festa Junina" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Festa Junina</h3>
+                        <span class="badge badge-lowpoly">Low Poly World</span>
+                        <p class="card-description">Celebrate vibrant cultural festivities in this colorful and lively virtual celebration.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/7tGPPrQ" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="Immersive-art.jpg" alt="Immersive Art History" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Immersive Art History</h3>
+                        <span class="badge badge-exhibition">Interactive Exhibition</span>
+                        <p class="card-description">Walk through art history and engage with masterpieces in an educational virtual gallery.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/pyZcXSi" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="VIVE-Store.jpg" alt="VIVE Flagship 3D Virtual Store" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">VIVE Flagship 3D Virtual Store</h3>
+                        <span class="badge badge-exhibition">Interactive Exhibition</span>
+                        <p class="card-description">Browse the latest VIVE products and technology in an interactive virtual retail environment.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/eQ9bFW9" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="vangogoh.jpg" alt="Van Gogh" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Van Gogh</h3>
+                        <span class="badge badge-exhibition">Interactive Exhibition</span>
+                        <p class="card-description">Explore the Vanished paintings immersive art gallery.</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="https://worlds.viverse.com/pTLQDc5" target="_blank" rel="noopener noreferrer" class="card-link">
+                <div class="card">
+                    <div class="card-image-wrapper">
+                        <img src="delirium.jpg" alt="Delirium 88" class="card-image">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Delirium 88</h3>
+                        <span class="badge badge-video">Video Integration</span>
+                        <p class="card-description">Explore atmospheric environments, interactive characters and integrated video.</p>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
